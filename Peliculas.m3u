@@ -72,9 +72,9 @@ https://archive.org/download/10_20260425_20260425/tex/11.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/noA2N0VdXVS9dsK3C0IH4RhKTBx.jpg" group-title="Acción",Cowboys Vs Aliens [1080p] [DUAL]
 https://archive.org/download/06_20260527/Nano/07.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/iHPYm59D7kF8yQr03hewusoyNET.jpg" group-title="Acción",Código Venganza (2026) [720p] [DUAL]
-https://archive.org/download/001_20260924_20260924_2029/Linux/001.mkv
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/iHPYm59D7kF8yQr03hewusoyNET.jpg" group-title="Acción",Código Venganza (2026) [720p] [DUAL]
 https://archive.org/download/alma-linux_20261124/linux/Deepin.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/iHPYm59D7kF8yQr03hewusoyNET.jpg" group-title="Acción",Código Venganza (2026) [720p] [DUAL]
+https://archive.org/download/001_20260924_20260924_2029/Linux/001.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bHRfwEREVWsioCQUv4Vsnh7PJV4.jpg" group-title="Acción",Dura de Matar (2026) [720p] [DUAL]
 https://archive.org/download/002_20260830_20260830/Git/002.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/aRnCzJL8spJkfoiuld78LKOabiD.jpg" group-title="Acción",Efecto Paradoja (2024) [480p] [DUAL]
@@ -247,6 +247,10 @@ https://archive.org/download/017_20260807/Unix/011.mkv
 https://archive.org/download/007_20260814/Unix/007.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bwNAjGUsHt35eqT0Aj8NHU02WPl.jpg" group-title="Acción",Karate Kid: Leyendas (2025) [480p] [DUAL]
 https://archive.org/download/linux_202506/linux/01.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/pRaCkd1UeJ00IWtKkgzO5xQZ3sq.jpg" group-title="Acción",Kick-Ass 1: Un superhéroe sin superpoderes (2010) [720p] [DUAL]
+https://archive.org/download/004_20261128/Linux/005.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/wjFX0jaUl7tfgN0CDAbdgqqRwOT.jpg" group-title="Acción",Kick-Ass 2 (2013) [720p] [DUAL]
+https://archive.org/download/006_20261128/Daemons/010.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/lfj709InbmljVqAXgUk2qjnujNN.jpg" group-title="Acción",Kill Bill Vol. 1 (2003) [480p] [DUAL]
 https://archive.org/download/02_20251014_202510/RPM/01.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/oEbYyyl3w2dptDZCfXr8NHEHFkl.jpg" group-title="Acción",Kill Bill Vol. 2 (2004) [480p] [DUAL]
@@ -254,9 +258,9 @@ https://archive.org/download/02_20251014_202510/RPM/02.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/oEbYyyl3w2dptDZCfXr8NHEHFkl.jpg" group-title="Acción",Kill Bill Vol. 2 (2004) [720p] [ESP]
 https://archive.org/download/00gt_20210720/k1llb12.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3IeoQ60SFtU2sEE0cJWhCoZdypT.jpg" group-title="Acción",Kill Bill: Todo el Sangriento Asunto (2025) [480p] [DUAL]
-https://archive.org/download/05_20260604/Servers/03.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3IeoQ60SFtU2sEE0cJWhCoZdypT.jpg" group-title="Acción",Kill Bill: Todo el Sangriento Asunto (2025) [480p] [DUAL]
 https://archive.org/download/06_20251017/rpm/06.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3IeoQ60SFtU2sEE0cJWhCoZdypT.jpg" group-title="Acción",Kill Bill: Todo el Sangriento Asunto (2025) [480p] [DUAL]
+https://archive.org/download/05_20260604/Servers/03.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5k3XRO7OoqEqUp2wg0syiOaRipK.jpg" group-title="Acción",Kill: Masacre En el Tren (2024) [480p] [DUAL]
 https://archive.org/download/05_20260501/upload/12.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/AgDkW4oDYSWIvZPniSQiRDgL6jf.jpg" group-title="Acción",King's Man El Origen (2021) [1080p] [DUAL]
@@ -389,6 +393,8 @@ https://archive.org/download/00naran/fgtyko/m3nt3im.mp4
 https://archive.org/download/00papay-4/m3nt1.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4B0uBbbCqFbxHprtt3EOvoa01B5.jpg" group-title="Acción",Mexican Gangster (2013) [272p] [UND]
 https://archive.org/download/solf-12/onai/mgs.avi
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1iqcUAwX0jT37jxJutERXfqTIAH.jpg" group-title="Acción",Misión Delta (2024) [720p] [ESP]
+https://archive.org/download/006_20261128/Daemons/006.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2unaOozOhQmJZaftBzYRiQ0wUZ3.jpg" group-title="Acción",Misión Extrema 2: Guerra Contra el Terror (2023) [720p] [DUAL]
 https://archive.org/download/007_20260807/Linux/004.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/y0hjsPyieqxcunEcAxb9mrrE09c.jpg" group-title="Acción",Misión Imposible 4: Protocolo Fantasma (2011) [480p] [DUAL]
@@ -597,6 +603,8 @@ https://archive.org/download/05_20260721/Linux/05.mkv
 http://archive.org/download/npr82752_zoqqa_1_20190323/subid0_p4r4_stre4ming_a85/1.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/az0k8pzdeqrrEO9iu8vL081bjA0.jpg" group-title="Acción",Stream (2024) [720p] [ESP]
 https://archive.org/download/12_20260503_20260503/upload/07.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/j9Ukn1hRqSyv5qhHgDHd1s1Dhsg.jpg" group-title="Acción",Street Fighter (2026) [720p] [DUAL]
+https://archive.org/download/006_20261128/Daemons/007.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/htPobUkM5h5VG9ClEJTKyyZTvNf.jpg" group-title="Acción",Sucker Punch: Mundo Surreal (2011) [720p] [DUAL]
 https://archive.org/download/04_20260619/new/01.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xhei2GX9L2H1eQlrHeFw44VNLd1.jpg" group-title="Acción",Supergir (2026) [720p] [DUAL]
@@ -623,10 +631,10 @@ https://archive.org/download/12_20260503_20260503/upload/09.mp4
 https://archive.org/download/004_20260813/Linux/005.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ryOVzYoGhiOn4QtkwSa8pUTivPO.jpg" group-title="Acción",The Furious (2026) [480p] [UND]
 https://archive.org/download/002_20260915/Up/002.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/zP19YO60jwEsfKd5Qf1UvA5uJu8.jpg" group-title="Acción",The Furious (2026) [720p] [DUAL]
-https://archive.org/download/servers_202609/Linux/010.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ryOVzYoGhiOn4QtkwSa8pUTivPO.jpg" group-title="Acción",The Furious (2026) [720p] [DUAL]
 https://archive.org/download/002_20260915/Up/002.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/zP19YO60jwEsfKd5Qf1UvA5uJu8.jpg" group-title="Acción",The Furious (2026) [720p] [DUAL]
+https://archive.org/download/servers_202609/Linux/010.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/z7ODkfXXHAWMkQUPUTIsOvIFxV7.jpg" group-title="Acción",The Skulls II: Sociedad Secreta 2 (2002) [480p] [ENG]
 https://archive.org/download/tutoriales_202506/TutorialesLinux/10.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9xjSHm0R9tII8JCWHS1VdbftFk1.jpg" group-title="Acción",The Twisters (2024) [720p] [DUAL]
@@ -1687,6 +1695,8 @@ https://archive.org/download/02_20260629/regedit/05.mkv
 https://archive.org/download/01_20260727_20260727_1859/Linux/003.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/iD5mbxxy5SPCgsp5qzyS6k2QQrn.jpg" group-title="Comedia",Un Papá Genial (1999) [320p] [UND]
 http://archive.org/download/ppfpfpffsfjdhdkskjdjdyffybxjdjxdbfjc/ppfpfpffsfjdhdkskjdjdyffybxjdjxdbfjc.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9EhEZ7pbtOd2EdgiLwHIcRR1A9u.jpg" group-title="Comedia",Un Toque de otro Mundo (2026) [1080p] [DUAL]
+https://archive.org/download/004_20261128/Linux/012.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/zOrZOaDd5RfF873lKoWE6rkZG9c.jpg" group-title="Comedia",Una boda con Swing (2020) [480p] [ESP]
 https://dl.dropboxusercontent.com/s/x4v1wuwyuwn9zma/theswingofthings.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/56aHU1F7Q4dssH9J8mM5lVkdSP5.jpg" group-title="Comedia",Una casa patas arriba (2007) [360p] [UND]
@@ -1775,6 +1785,8 @@ https://archive.org/download/003_20260804/Unix/005.mkv
 https://archive.org/download/04_20250613_20250613/c%2B%2B/03.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/AqFRon8p9ffsxD55tp6gKi24cMc.jpg" group-title="Documental",Un hijo propio (2026) [1080p] [ESP]
 https://archive.org/download/unix_20260925/Unix/006.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yE4wXKB4KPB1Jpp3gDQz5zD1HCa.jpg" group-title="Drama", l'âme de Paris (2026) [1080p] [DUAL]
+https://archive.org/download/006_20261128/Daemons/009.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9t53ZxEyWW3hUhYX7TgaXM0FdsM.jpg" group-title="Drama",#Alive (2020) [DUAL] [720p]
 https://archive.org/download/001_20261102/Linux/004.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/kNXglfb4CT8pNQxVdqnYOeKyG3E.jpg" group-title="Drama",15 Asesinatos (2020) [480p] [DUAL]
@@ -1820,9 +1832,9 @@ https://archive.org/download/10_20260504_20260504/Linux/10.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/zBVNawbcB9z3cQw3uOvQ6dTLBS2.jpg" group-title="Drama",Batman (2022) [358p] [ESP]
 https://archive.org/download/descarga_202101/dfdf/b4mm44n.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bg8Fi5Vt9DhtuzWmyUn9qkljblu.jpg" group-title="Drama",Blue Sun Palace (2025) [720p] [DUAL]
-https://archive.org/download/11_20260419_20260419/Federratas/03.mkv
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bg8Fi5Vt9DhtuzWmyUn9qkljblu.jpg" group-title="Drama",Blue Sun Palace (2025) [720p] [DUAL]
 https://archive.org/download/09_20260425/Linux/07.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bg8Fi5Vt9DhtuzWmyUn9qkljblu.jpg" group-title="Drama",Blue Sun Palace (2025) [720p] [DUAL]
+https://archive.org/download/11_20260419_20260419/Federratas/03.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/qhPv5QHEI1Rl8Rphxf93e7wUBEs.jpg" group-title="Drama",Brigada 49 (2004) [720p] [DUAL]
 https://archive.org/download/008_20260821/Edit/002.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/qtDaBufk3MLmMCYV1W0N1MVBepn.jpg" group-title="Drama",Burning Hearts (2022) [720p] [DUAL]
@@ -1979,10 +1991,10 @@ https://archive.org/download/disco-duro_202112/extr40rd1n4.mp4
 https://archive.org/download/02_20260701/handbrake/04.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gA6gtBa0fWiC3KkEkyPAyhkoFlY.jpg" group-title="Drama",Feroz II (2004) [720p] [ESP]
 https://archive.org/download/02_20260715_202607/daemons/01.mkv
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gpvlDdAfr3ImydsZxGnYM0bcrJg.jpg" group-title="Drama",Flags Of Our Fathers (2006) [720p] [ENG]
-https://archive.org/download/01_20260630_20260630/regedit/03.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gpvlDdAfr3ImydsZxGnYM0bcrJg.jpg" group-title="Drama",Flags of Our Fathers (2006) [720p] [ENG]
 https://archive.org/download/01_20260701_20260701_1722/project/02.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gpvlDdAfr3ImydsZxGnYM0bcrJg.jpg" group-title="Drama",Flags Of Our Fathers (2006) [720p] [ENG]
+https://archive.org/download/01_20260630_20260630/regedit/03.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/kLqt9zuZqxDqaRWdlY7nvWbTaCy.jpg" group-title="Drama",Flores En El Ático (2014) [400p] [UND]
 https://archive.org/download/011_20260919/Unix/008.avi
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/kLqt9zuZqxDqaRWdlY7nvWbTaCy.jpg" group-title="Drama",Flores En El Ático (2014) [480p] [ENG]
@@ -2213,6 +2225,8 @@ https://archive.org/download/00-sierte/p4t3r.mp4
 https://archive.org/download/03_20260424/Linux/09.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ftkKVbk4sQEcekuaGJvpvXcNs32.jpg" group-title="Drama",Pearl (2022) [480p] [DUAL]
 https://archive.org/download/03_20250627_202506/RPM/01.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/y1koE0HE4PpI3wEWp0zrOXsEH4J.jpg" group-title="Drama",Pecados (2026) [1080p] [DUAL]
+https://archive.org/download/004_20261128/Linux/011.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/sh1dRGFjbjwWMA6YfNms5N7OqIv.jpg" group-title="Drama",Pelotón (1986) [720p] [ESP]
 https://archive.org/download/039_20200504/039.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uKrcs0IO9QsY17HM8sTEbERsvwo.jpg" group-title="Drama",Pequeños Secretos (2021) [1080p] [DUAL]
@@ -2239,12 +2253,16 @@ https://archive.org/download/brandy_20261005/Linux/004.mkv
 https://archive.org/download/00naran/r3nd1r1.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xvVTKG8NLAMpzXaFPGIWyRBlOw7.jpg" group-title="Drama",Retratos de una Obsesión (2001) [1080p] [DUAL]
 https://archive.org/download/0002_20260623/servers/0003.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xvVTKG8NLAMpzXaFPGIWyRBlOw7.jpg" group-title="Drama",Retratos de una Obsesión (2002) [1080p] [DUAL]
+https://archive.org/download/004_20261128/Linux/008.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/egGf0ra9FYRKCkkS3noaydcfrwB.jpg" group-title="Drama",Ritmo y seducción (2006) [720p] [ENG]
 https://dl.dropbox.com/s/5xxatlf4p4e9l5f/the%20lead%20%282020%29%20%28ss_cany%29.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/tz2xgFG1peQGcUUCywVwFMFvSYd.jpg" group-title="Drama",Réquiem por un Sueño (2000) [384p]
 https://dl.dropbox.com/s/thtxdmhw66wosvm/r3qu1em%20f0r%20a%20dr3am.avi
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vPBy6cDPYMcj35lpl3W5kPEc2OB.jpg" group-title="Drama",Savage House (2026) [720p] [DUAL]
 https://archive.org/download/004_20260729/Linux/004.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/xmfC7mUIZWyc0Mez55qwoHTQUNJ.jpg" group-title="Drama",Sensatez y sentimiento (2026) [720p] [DUAL]
+https://archive.org/download/001_20261127_202611/Unix/002.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/eX6WC02RFdm2Om6iPzV5YV3wFAv.jpg" group-title="Drama",Seven Veils (2025) [480p] [DUAL]
 https://archive.org/download/09_20260503_202605/Linux/00.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/o4HT3Ap5c99W4FYpdXUtTvxGgPc.jpg" group-title="Drama",Showgirls (1995) [720p] [DUAL]
@@ -2284,9 +2302,9 @@ https://archive.org/download/03_20260704/Linux/04.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nitJxV5GfaOB44VVOpVx2fOxnuT.jpg" group-title="Drama",The Godfather Parte 2 (1974) [720p] [ESP]
 https://archive.org/download/032_20200504/032.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3Px3gNmMbWBDQJGkrCMI4RUn08P.jpg" group-title="Drama",The Mad Game (2022) [720p] [DUAL]
-https://archive.org/download/07_20260607/upload/06.mkv
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3Px3gNmMbWBDQJGkrCMI4RUn08P.jpg" group-title="Drama",The Mad Game (2022) [720p] [DUAL]
 https://archive.org/download/05_20260705_202607/SERVERS/01.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3Px3gNmMbWBDQJGkrCMI4RUn08P.jpg" group-title="Drama",The Mad Game (2022) [720p] [DUAL]
+https://archive.org/download/07_20260607/upload/06.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/zbT4sxoCEeFWlQG4SC5X9Q8v6PC.jpg" group-title="Drama",The Mosquito Bowl (2026) [1080p] [DUAL]
 https://archive.org/download/cent-os_20261125/Linux/Kali.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/qIvZJM4FduzTZ0P2qFK2gdcZ2vC.jpg" group-title="Drama",The Plague (2025) [720p] [DUAL]
@@ -2314,9 +2332,9 @@ https://archive.org/download/03_20260601_20260601/Edit/06.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rXoZYWd2G7pBh8N8Cp5ZO5Sjzbl.jpg" group-title="Drama",Trust (2025) [720p] [DUAL]
 https://archive.org/download/10_20260425_20260425/tex/03.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5DRlbS7a2D6lXx1OZo2egdheX6n.jpg" group-title="Drama",Turn Me On (2024) [720p] [DUAL]
-https://archive.org/download/01_20250808_20250808_1322/daemons/04.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5DRlbS7a2D6lXx1OZo2egdheX6n.jpg" group-title="Drama",Turn Me On (2024) [720p] [DUAL]
 https://archive.org/download/10_20260425_20260425/tex/04.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5DRlbS7a2D6lXx1OZo2egdheX6n.jpg" group-title="Drama",Turn Me On (2024) [720p] [DUAL]
+https://archive.org/download/01_20250808_20250808_1322/daemons/04.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ODTuap8nZNMSDyWynCTID2lTCF.jpg" group-title="Drama",Un Amor Inesperado (Love Happens) (2009) [356p] [UND]
 https://archive.org/download/elbaile_202002/elbaile.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/iy7Ersw8H4I1U5cA9bFyJpMrTTM.jpg" group-title="Drama",Un buen abogado (2026) [1080p] [DUAL]
@@ -2330,9 +2348,9 @@ http://archive.org/download/kuhlman_1_20190504/2.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uDZJph23idOLBmImnuaZBlF3TgP.jpg" group-title="Drama",Un sueño posible (2009) [720p] [ENG]
 https://dl.dropboxusercontent.com/s/ypwzz6z4ifg72m8/the%20blind%20side.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/pxKbpqPVjRQj87G8Pd6sQsbmf4S.jpg" group-title="Drama",Una Mente Brillante (2001) [1080p] [DUAL]
-https://archive.org/download/linux_202610/Linux/009.mkv
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/pxKbpqPVjRQj87G8Pd6sQsbmf4S.jpg" group-title="Drama",Una Mente Brillante (2001) [1080p] [DUAL]
 https://archive.org/download/02_20260617/upload/02.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/pxKbpqPVjRQj87G8Pd6sQsbmf4S.jpg" group-title="Drama",Una Mente Brillante (2001) [1080p] [DUAL]
+https://archive.org/download/linux_202610/Linux/009.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bf9ojBGbivquotOyAE2y669rYVO.jpg" group-title="Drama",Una Mujer sin Pasado (2026) [1080p] [DUAL]
 https://archive.org/download/004_20260830/Git/006.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nCEQ9PWAuIdxj9AskLf6Gbec16d.jpg" group-title="Drama",Una Vida Por Delante (2005) [720p]
@@ -2365,12 +2383,18 @@ https://archive.org/download/09_20260501/upload/04.mp4
 https://archive.org/download/02_20260404_20260404/up/04.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/l3Ng3mRtQ6YN4SfFPCk9oxSGa3i.jpg" group-title="Fantasía",Alicia En el País de las Maravillas (2010) [720p] [DUAL]
 https://archive.org/download/02_20260404_20260404/up/03.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/wduJFXlHQTIw1TBf6kTO3bHf2VN.jpg" group-title="Fantasía",Animales fantásticos 1: Y dónde encontrarlos (2016) [720p] [DUAL]
+https://archive.org/download/001_20261127_202611/Unix/001.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/wduJFXlHQTIw1TBf6kTO3bHf2VN.jpg" group-title="Fantasía",Animales Fantásticos 1: y Dónde Encontrarlos Fantastic Beasts And Where To Find Them (2016) [480p] [DUAL]
 https://dl.dropbox.com/scl/fi/td9xojb54ism0fb98ob2v/Fantastic-Beasts-and-Where-to-Find-Them-2016-DUAL.mp4?rlkey=j2ms437bviaeipe519psf2my9&st=i9ra2vgl&dl=1
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/p4BabO5lvfXnIsVIBLDpN2wLORz.jpg" group-title="Fantasía",Animales Fantásticos 2: los Crímenes de Grindelwald (2018) [480p] [DUAL]
 https://dl.dropbox.com/scl/fi/clwxu0f9dd2ltfi099jnq/FB02.mp4?rlkey=iyzrgwmvh2v39ly2kdpwnui2p&st=st6geewl&dl=1
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/p4BabO5lvfXnIsVIBLDpN2wLORz.jpg" group-title="Fantasía",Animales fantásticos 2: Los crímenes de Grindelwald (2018) [720p] [DUAL]
+https://archive.org/download/004_20261128/Linux/004.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yOeuJdwag4bAlnvgrdweRoiuXGC.jpg" group-title="Fantasía",Animales Fantásticos 3: los Secretos de Dumbledore (2022) [480p] [DUAL]
 https://dl.dropbox.com/scl/fi/tk8eourztizt4786w9tm1/Fb3.mp4?rlkey=a3qxmcideiuy9bktmznekm7z4&st=gbhjnxgm&dl=1
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yOeuJdwag4bAlnvgrdweRoiuXGC.jpg" group-title="Fantasía",Animales fantásticos 3: Los secretos de Dumbledore (2022) [720p] [DUAL]
+https://archive.org/download/001_20261127_202611/Unix/003.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6debIlJbEyPoAfiV3WPXx9rvfHC.jpg" group-title="Fantasía",Atrapando A Un Monstruo (2025) [1080p] [DUAL]
 https://archive.org/download/02_20260714/media/06.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7ovDDTT8PtlI4fZ1PaFYwR7FgcC.jpg" group-title="Fantasía",Babe el Puerquito Valiente (1995) [720p] [DUAL]
@@ -2642,9 +2666,9 @@ https://archive.org/download/04_20250728_20250728_1905/Linux/05.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/zDdmGyJ2uTYscOz1bVslQTPrp1a.jpg" group-title="Suspense",Avenida Cloverfield 10 (2016) [720p] [DUAL]
 https://archive.org/download/001_20261109_202611/Unix/007.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rCfVv40XBQ7SEUibGARr5AR9QtT.jpg" group-title="Suspense",Bajo Anestesia (2007) [720p] [DUAL]
-https://archive.org/download/02_20260624_20260624/edit/03.mkv
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rCfVv40XBQ7SEUibGARr5AR9QtT.jpg" group-title="Suspense",Bajo Anestesia (2007) [720p] [DUAL]
 https://archive.org/download/03_20260627_202606/daemons/02.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rCfVv40XBQ7SEUibGARr5AR9QtT.jpg" group-title="Suspense",Bajo Anestesia (2007) [720p] [DUAL]
+https://archive.org/download/02_20260624_20260624/edit/03.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rCfVv40XBQ7SEUibGARr5AR9QtT.jpg" group-title="Suspense",Bajo anestesia (2007) [DUAL] [1080p]
 https://archive.org/download/Cakasawa/Linux/07.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4BTPtaRLqFEvnaYYr6MAuWCoKSN.jpg" group-title="Suspense",Bajo el silencio del agua (2023) [720p] [DUAL]
@@ -2680,11 +2704,11 @@ https://archive.org/download/001_20261030_202610/Unix/002.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/pZ7pceZrcJjAzlbYz71Z7GwJ7Id.jpg" group-title="Suspense",Compulsion (2016) [480p] [UND]
 https://archive.org/download/001_20261024_20261024_2151/Unix/001.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/pZ7pceZrcJjAzlbYz71Z7GwJ7Id.jpg" group-title="Suspense",Compulsion (2016) [720p] [DUAL]
-https://archive.org/download/001_20261024_20261024_2151/Unix/001.mkv
+https://archive.org/download/001_20261013/Unix/007.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/pZ7pceZrcJjAzlbYz71Z7GwJ7Id.jpg" group-title="Suspense",Compulsion (2016) [720p] [DUAL]
 https://archive.org/download/001_20261018_20261018_1802/Unix/002.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/pZ7pceZrcJjAzlbYz71Z7GwJ7Id.jpg" group-title="Suspense",Compulsion (2016) [720p] [DUAL]
-https://archive.org/download/001_20261013/Unix/007.mkv
+https://archive.org/download/001_20261024_20261024_2151/Unix/001.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/dKUXpUryPHGnkFThqhXtad4O8jE.jpg" group-title="Suspense",Conexión peligrosa (2026) [720p] [DUAL]
 https://archive.org/download/003_20260911/Linux/004.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/94Kaz00OQFnfHRpQAw8UX4gvUaR.jpg" group-title="Suspense",Criatura misteriosa (2020) [480p] [DUAL]
@@ -2694,9 +2718,9 @@ https://archive.org/download/01_20260506_202605/Linux/05.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mg55o7TbHCFlyVFpkaLvl2NY8se.jpg" group-title="Suspense",Deuda de sangre (2002) [720p] [DUAL]
 https://archive.org/download/Varios-Linux/Unix/005.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bEOvj0cEDHTXiyYlCSJ76BpzPuB.jpg" group-title="Suspense",Doble Traición (2025) [720p] [ESP]
-https://archive.org/download/02_20260425_20260425_1709/Latex/10.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bEOvj0cEDHTXiyYlCSJ76BpzPuB.jpg" group-title="Suspense",Doble Traición (2025) [720p] [ESP]
 https://archive.org/download/02_20260502_20260502/upload/04.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bEOvj0cEDHTXiyYlCSJ76BpzPuB.jpg" group-title="Suspense",Doble Traición (2025) [720p] [ESP]
+https://archive.org/download/02_20260425_20260425_1709/Latex/10.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/b4KjeGYcYj7DtJpSR6HVdNuNZum.jpg" group-title="Suspense",Don't Leave Home (2018) [720p] [DUAL]
 https://archive.org/download/007_20260814/Unix/005.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/y6wmFX2hY3GS1rWpCwh5MnsMzLa.jpg" group-title="Suspense",Dragón Rojo (2002) [1080p] [DUAL]
@@ -2788,15 +2812,15 @@ https://archive.org/download/02_20260714/media/01.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/AhHDhqLU4817cPc6crmc45vCK55.jpg" group-title="Suspense",Hazte el muerto (2026) [720p] [DUAL]
 https://archive.org/download/001_20261107_202611/Unix/002.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9KVkDMKC2AHsZa3uveAhundJEel.jpg" group-title="Suspense",Hell in Paradise (2025) [1080p] [DUAL]
-https://archive.org/download/001_20261024_20261024_1922/Unix/003.mkv
+https://archive.org/download/001_20261021_202610/Unix/001.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9KVkDMKC2AHsZa3uveAhundJEel.jpg" group-title="Suspense",Hell in Paradise (2025) [1080p] [DUAL]
 https://archive.org/download/001_20261024_202610/Linux/003.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9KVkDMKC2AHsZa3uveAhundJEel.jpg" group-title="Suspense",Hell in Paradise (2025) [1080p] [DUAL]
-https://archive.org/download/001_20261021_202610/Unix/001.mkv
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9KVkDMKC2AHsZa3uveAhundJEel.jpg" group-title="Suspense",Hell in Paradise (2025) [480p] [UND]
-https://archive.org/download/001_20261024_202610/Linux/003.mp4
+https://archive.org/download/001_20261024_20261024_1922/Unix/003.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9KVkDMKC2AHsZa3uveAhundJEel.jpg" group-title="Suspense",Hell in Paradise (2025) [480p] [UND]
 https://archive.org/download/001_20261024_20261024_1922/Unix/003.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9KVkDMKC2AHsZa3uveAhundJEel.jpg" group-title="Suspense",Hell in Paradise (2025) [480p] [UND]
+https://archive.org/download/001_20261024_202610/Linux/003.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rpo3DJFMOSAz27gDwxJ5LIwIFni.jpg" group-title="Suspense",Heretic (2024) [480p] [UND]
 https://archive.org/download/05_20241210_202412/utp/7549.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/wbM7cWkaHpUGiLkjd2ZaJiHLLCr.jpg" group-title="Suspense",Hurry Up Tomorrow: Más Allá de los Reflectores (2025) [480p] [DUAL]
@@ -2840,13 +2864,13 @@ https://archive.org/download/05_20260705_202607/SERVERS/06.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6GWkGv9Dd6GeOBgqZjOa9ReUWHS.jpg" group-title="Suspense",La Invasión (2018) [720p] [DUAL]
 https://archive.org/download/11_20260503_20260503/upload/11.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bggTVSVG96J3EzUDfEw0fY674Sw.jpg" group-title="Suspense",La Isla Maldita (2004) [720p] [DUAL]
-https://archive.org/download/02_20260617/upload/01.mkv
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bggTVSVG96J3EzUDfEw0fY674Sw.jpg" group-title="Suspense",La Isla Maldita (2004) [720p] [DUAL]
 https://archive.org/download/linux_202610/Linux/005.mkv
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/8PBhufByqXi3zH9uF1dHeTlzgZ1.jpg" group-title="Suspense",La mujer del camarote 10 (2025) [720p] [DUAL]
-https://archive.org/download/05_20251015/deb/03.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bggTVSVG96J3EzUDfEw0fY674Sw.jpg" group-title="Suspense",La Isla Maldita (2004) [720p] [DUAL]
+https://archive.org/download/02_20260617/upload/01.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/8PBhufByqXi3zH9uF1dHeTlzgZ1.jpg" group-title="Suspense",La mujer del camarote 10 (2025) [720p] [DUAL]
 https://archive.org/download/linux_202604/unix/07.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/8PBhufByqXi3zH9uF1dHeTlzgZ1.jpg" group-title="Suspense",La mujer del camarote 10 (2025) [720p] [DUAL]
+https://archive.org/download/05_20251015/deb/03.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/umtfX1P3bzgl9fOSQL64DRY6juT.jpg" group-title="Suspense",La noche perdida (2018) [720p] [DUAL]
 https://archive.org/download/05_20260725/Linux/05.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/wlzOYuQ8uurwAeb0N64mcoMX0eE.jpg" group-title="Suspense",La Noche Siempre Llega (2025) [720p] [DUAL]
@@ -2878,9 +2902,9 @@ https://archive.org/download/02_20260613/YA/01.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/pUvs1iFFMDy3sNp5dNmkRak1oxD.jpg" group-title="Suspense",Los creyentes (2026) [1080p] [ESP]
 https://archive.org/download/01_20260724_20260724_1755/Linux/01.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q6xHynnnKepa4WUfqpwUlJjFuec.jpg" group-title="Suspense",Los crímenes de la academia (2022) [480p] [DUAL]
-https://archive.org/download/01_20250819_20250819_1912/linux/04.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q6xHynnnKepa4WUfqpwUlJjFuec.jpg" group-title="Suspense",Los crímenes de la academia (2022) [480p] [DUAL]
 https://archive.org/download/12_20260425_202604/unix/10.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q6xHynnnKepa4WUfqpwUlJjFuec.jpg" group-title="Suspense",Los crímenes de la academia (2022) [480p] [DUAL]
+https://archive.org/download/01_20250819_20250819_1912/linux/04.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/p4U0DQdxK7VeFImi2gzFKhe1JuB.jpg" group-title="Suspense",Los Habitantes (2023) [480p] [ESP]
 https://archive.org/download/02_20260502_20260502_2006/upload/01.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/w8jnoNb6ND8WcYPkKyDhrgOvRqf.jpg" group-title="Suspense",Los Ilusionistas 2 (2016) [1080p] [DUAL]
@@ -2892,15 +2916,15 @@ https://archive.org/download/03_20260424/Linux/07.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/8KbkyaBuFugMcGto7W02PRvmbXA.jpg" group-title="Suspense",Los Ilusionistas: Nada Es Lo Que Parece (2013) [1080p] [DUAL]
 https://archive.org/download/03_20260424/Linux/05.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mfxB4sW17t3yMdgxwCsCafGkrPk.jpg" group-title="Suspense",Los mensajeros (2007) [1080p] [DUAL]
-https://archive.org/download/001_20261024/Unix/003.mkv
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mfxB4sW17t3yMdgxwCsCafGkrPk.jpg" group-title="Suspense",Los mensajeros (2007) [1080p] [DUAL]
 https://archive.org/download/001_20261021_202610/Unix/003.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mfxB4sW17t3yMdgxwCsCafGkrPk.jpg" group-title="Suspense",Los mensajeros (2007) [1080p] [DUAL]
+https://archive.org/download/001_20261024/Unix/003.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mfxB4sW17t3yMdgxwCsCafGkrPk.jpg" group-title="Suspense",Los mensajeros (2007) [480p] [UND]
 https://archive.org/download/001_20261024/Unix/003.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mfxB4sW17t3yMdgxwCsCafGkrPk.jpg" group-title="Suspense",Los mensajeros (2007) [720p] [ESP]
-https://archive.org/download/12_20260425_202604/unix/08.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mfxB4sW17t3yMdgxwCsCafGkrPk.jpg" group-title="Suspense",Los mensajeros (2007) [720p] [ESP]
 https://archive.org/download/9_20250723_20250723/linux/12.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mfxB4sW17t3yMdgxwCsCafGkrPk.jpg" group-title="Suspense",Los mensajeros (2007) [720p] [ESP]
+https://archive.org/download/12_20260425_202604/unix/08.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/lmTEYi3TszbIHUJjqHkRM3L4wbd.jpg" group-title="Suspense",Medianoche En el Switchgrass (2021) [720p] [ESP]
 https://archive.org/download/pacto1/m3d1an0.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vJgosLzzHbny5Kls82LnAA3iTfa.jpg" group-title="Suspense",Misdirection (2026) [720p] [DUAL]
@@ -2908,11 +2932,11 @@ https://archive.org/download/04_20260619/new/06.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/x3G3CCvLYy4EoLuhuUB9YlReFIN.jpg" group-title="Suspense",MK Ultra Controlando mentes (2022) [720p] [DUAL]
 https://archive.org/download/008_20260821/Edit/007.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/tmZXiSht2bFjowcS2fMeI6mFFC1.jpg" group-title="Suspense",Morirás en 6 horas (2024) [480p] [DUAL]
-https://archive.org/download/linux_202604/unix/11.mp4
+https://archive.org/download/06_20260426/manjaritos/11.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/tmZXiSht2bFjowcS2fMeI6mFFC1.jpg" group-title="Suspense",Morirás en 6 horas (2024) [480p] [DUAL]
 https://archive.org/download/01_20250819_20250819_1912/linux/05.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/tmZXiSht2bFjowcS2fMeI6mFFC1.jpg" group-title="Suspense",Morirás en 6 horas (2024) [480p] [DUAL]
-https://archive.org/download/06_20260426/manjaritos/11.mp4
+https://archive.org/download/linux_202604/unix/11.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/i03AIO5p7XG14ZgZiv1LbgbgpJU.jpg" group-title="Suspense",Morirás en 6 horas (2024) [480p] [UND]
 https://archive.org/download/004_20260906/Unix/008.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/i03AIO5p7XG14ZgZiv1LbgbgpJU.jpg" group-title="Suspense",Morirás en 6 horas (2024) [720p] [DUAL]
@@ -2942,15 +2966,15 @@ https://archive.org/download/017_20260807/Unix/013.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nsZaRoXLjVyP9TpksJbyqcL581m.jpg" group-title="Suspense",Operación Matar al Papa (2025) [1080p] [DUAL]
 https://archive.org/download/001_20261015/Unix/001.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3ALvmC25TzvLxzdI7AerT3P1SYw.jpg" group-title="Suspense",Parque de las almas (2022) [480p] [DUAL]
-https://archive.org/download/02_20260502_20260502/upload/01.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3ALvmC25TzvLxzdI7AerT3P1SYw.jpg" group-title="Suspense",Parque de las almas (2022) [480p] [DUAL]
 https://archive.org/download/07_20260501/upload/04.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3ALvmC25TzvLxzdI7AerT3P1SYw.jpg" group-title="Suspense",Parque de las almas (2022) [480p] [DUAL]
+https://archive.org/download/02_20260502_20260502/upload/01.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/crKwaK7mqHOOfcmaUEPiw87acit.jpg" group-title="Suspense",Parto Maldito (2025) [1080p] [DUAL]
-https://archive.org/download/001_20261024_20261024_2151/Unix/003.mkv
+https://archive.org/download/001_20261021_202610/Unix/005.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/crKwaK7mqHOOfcmaUEPiw87acit.jpg" group-title="Suspense",Parto Maldito (2025) [1080p] [DUAL]
 https://archive.org/download/06_20260630/project/05.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/crKwaK7mqHOOfcmaUEPiw87acit.jpg" group-title="Suspense",Parto Maldito (2025) [1080p] [DUAL]
-https://archive.org/download/001_20261021_202610/Unix/005.mkv
+https://archive.org/download/001_20261024_20261024_2151/Unix/003.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/crKwaK7mqHOOfcmaUEPiw87acit.jpg" group-title="Suspense",Parto Maldito (2025) [480p] [UND]
 https://archive.org/download/001_20261024_20261024_2151/Unix/003.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bkIhygnbv9ydlDo4SEsOcqGgQD4.jpg" group-title="Suspense",Perdida (2014) [720p] [DUAL]
@@ -2965,10 +2989,10 @@ https://archive.org/download/index_20240823/cursos/02.mp4
 https://archive.org/download/05_20260605/samba/04.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fqUakfM8wH4IWULIkhRyZqNZveD.jpg" group-title="Suspense",Príncipes salvajes (2024) [480p] [UND]
 https://archive.org/download/01_20240901_20240901_1848/bordados/02.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7tIgfsTWuzXKR2kLRUPrLRTbcuo.jpg" group-title="Suspense",Psicópata: el Asesino del Conejo Blanco (2026) [720p] [ESP]
-https://archive.org/download/02_20260526_202605/Linux/01.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7tIgfsTWuzXKR2kLRUPrLRTbcuo.jpg" group-title="Suspense",Psicópata: El Asesino del Conejo Blanco (2026) [720p] [ESP]
 https://archive.org/download/03_20260710_202607/project/01.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7tIgfsTWuzXKR2kLRUPrLRTbcuo.jpg" group-title="Suspense",Psicópata: el Asesino del Conejo Blanco (2026) [720p] [ESP]
+https://archive.org/download/02_20260526_202605/Linux/01.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/tJ7piW0Awz9DJfJ2kgxWSpvL1qm.jpg" group-title="Suspense",Punto de Quiebra (2026) [720p] [UND]
 https://archive.org/download/001_20261111_20261111/Unix/007.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/j3Q2MrpmaOrKfN2pInNvRNhYa4G.jpg" group-title="Suspense",Putin (2025) [480p] [DUAL]
@@ -2996,17 +3020,17 @@ https://archive.org/download/04_20260618/new/05.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/AnkEFuFG4M20Y3Ir06woW8eGMVp.jpg" group-title="Suspense",Siempre Fiel (2022) [480p] [UND]
 https://archive.org/download/11_20260503_20260503/upload/08.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3NE1VeWYVuc9zkR08Eg6JhEdnz1.jpg" group-title="Suspense",Sin Límites (2011) [720p] [DUAL]
-https://archive.org/download/07_20260430_20260430_2109/editores/08.mkv
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3NE1VeWYVuc9zkR08Eg6JhEdnz1.jpg" group-title="Suspense",Sin Límites (2011) [720p] [DUAL]
 https://archive.org/download/11_20260419_20260419/Federratas/05.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3NE1VeWYVuc9zkR08Eg6JhEdnz1.jpg" group-title="Suspense",Sin Límites (2011) [720p] [DUAL]
+https://archive.org/download/07_20260430_20260430_2109/editores/08.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rmx6bCD4w8Fanqat2kdv7zaHJad.jpg" group-title="Suspense",Sobrevivientes Después del Terremoto (2023) [480p] [DUAL]
 https://archive.org/download/12_20260503_20260503/upload/12.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/f0Z5q8HMksgmNkAtNEaY7h7c1lx.jpg" group-title="Suspense",Soldado Universal (1992)
 https://ia601507.us.archive.org/10/items/bfrbc/54ib5.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/e8sIhjsnYxVoQOyXJU7DbAPaKsN.jpg" group-title="Suspense",SOMBRAS DEL MIEDO (2023) [720p] [DUAL]
-https://archive.org/download/001_20261019_20261019_1613/Unix/004.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/e8sIhjsnYxVoQOyXJU7DbAPaKsN.jpg" group-title="Suspense",Sombras del Miedo (2023) [720p] [DUAL]
 https://archive.org/download/002_20260819_20260819_1814/Linux/005.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/e8sIhjsnYxVoQOyXJU7DbAPaKsN.jpg" group-title="Suspense",SOMBRAS DEL MIEDO (2023) [720p] [DUAL]
+https://archive.org/download/001_20261019_20261019_1613/Unix/004.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bNErActDctl6cdUGw9pnjSCmyhQ.jpg" group-title="Suspense",Soulm8te (2026) [720p] [DUAL]
 https://archive.org/download/005_20260803/Linux/007.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/lWdpUOhnJ8uWWO1G1vbyUsCliov.jpg" group-title="Suspense",Strung (2026) [1080p] [DUAL]
@@ -3041,6 +3065,8 @@ https://archive.org/download/tutoriales_202506/TutorialesLinux/11.mp4
 https://archive.org/download/03_20260704/Linux/05.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1PXq4YKRO0JQ6YqS4Zpp8fr1Ttn.jpg" group-title="Suspense",Tiburón blanco La bestia del mar (2025) [720p] [DUAL]
 https://archive.org/download/002_20260922_202609/Linux/005.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vCdWkCGW3cOjoH2uxCOB4H52Wpq.jpg" group-title="Suspense",Todos Los Tonos del Placer (2026) [1080p] [DUAL]
+https://archive.org/download/006_20261128/Daemons/013.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6dyywsASofvu1wUB6FVxdeZYyTQ.jpg" group-title="Suspense",Trance (2013) [720p] [DUAL]
 https://archive.org/download/01_20260613_20260613/upload/04.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/6SKenvCWPTB8v1Uw06E1uG81vUR.jpg" group-title="Suspense",Transcendence Identidad virtual (2014) [720p] [DUAL]
