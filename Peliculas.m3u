@@ -1,4 +1,13 @@
 ﻿#EXTM3U
+#EXTINF:-1 group-title="Suspense" tvg-logo="https://image.tmdb.org/t/p/w500/dOO8M71ROj5V8gsC2O2gRt52YDV.jpg",Scorpion (2026) [1080p] [DUAL]
+https://archive.org/download/ReHappy/Linux/001.mkv
+#EXTINF:-1 group-title="Comedia" tvg-logo="https://image.tmdb.org/t/p/w500/xPSur71bxvFVdQ6RdKv0yaVKT2n.jpg",Riff Raff (2025) [720p] [DUAL]
+https://archive.org/download/ReHappy/Linux/002.mkv
+#EXTINF:-1 group-title="Drama" tvg-logo="https://image.tmdb.org/t/p/w500/vLTAgQJGfrYfoXgF9dgjoNOXCdq.jpg",Chica al límite (2025) [720p] [DUAL]
+https://archive.org/download/ReHappy/Linux/003.mkv
+#EXTINF:-1 group-title="Drama" tvg-logo="https://image.tmdb.org/t/p/w500/qhh7YObM1CkODfc03SDI0v3fRcJ.jpg",Las chicas no lloran (2026) [720p] [DUAL]
+https://archive.org/download/ReHappy/Linux/004.mkv
+
 #EXTINF:-1 group-title="Drama" tvg-logo="https://image.tmdb.org/t/p/w500/trTuHiOaBa6uWiDnCoO8OtkK7kH.jpg",Haps Crime Doesn't Pay (2025) [720p] [DUAL]
 https://archive.org/download/001_20261209_202612/Linux/001.mkv
 #EXTINF:-1 group-title="Drama" tvg-logo="https://image.tmdb.org/t/p/w500/azXoEA108BvWjeKxIW9tfYlxY2I.jpg",Espartaco (1960) [1080p] [DUAL]
