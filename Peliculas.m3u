@@ -1,10 +1,4 @@
 ﻿#EXTM3U
-#EXTINF:-1 group-title="Fantasía" tvg-logo="https://image.tmdb.org/t/p/w500/ekfB30eDEJAHHEW7yI4gLcq0k3A.jpg",Ebenezer Los fantasmas de Navidad (2026) [SUBBED]
-https://archive.org/download/plim-plim_202612/Unix/004.mp4
-#EXTINF:-1 group-title="Animación" tvg-logo="https://image.tmdb.org/t/p/w500/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",Batman Knightfall Part 2 Knightquest (2026) [480p] [UND]
-https://archive.org/download/plim-plim_202612/Unix/005.mkv
-#EXTINF:-1 group-title="Fantasía" tvg-logo="https://image.tmdb.org/t/p/w500/ekfB30eDEJAHHEW7yI4gLcq0k3A.jpg",Ebenezer Los fantasmas de Navidad (2026) [720p] [UND]
-https://archive.org/download/plim-plim_202612/Unix/006.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/h7Lcio0c9ohxPhSZg42eTlKIVVY.jpg" group-title="Acción",300 (2007) [480p] [ENG]
 https://archive.org/download/09_20260501/upload/08.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mDxgQe2urgVZgf6PV9yW9zMoXap.jpg" group-title="Acción",40 Acres (2025) [720p] [DUAL]
@@ -727,6 +721,8 @@ http://archive.org/download/4k-1r-4-3sp_202101/4k1r4%203sp.mkv
 https://archive.org/download/plim-plim_202612/Unix/001.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fXvnylD29aoKx4ai3wBlHRXMSVp.jpg" group-title="Animación",Batman Knightfall Part 1 Knightfall (2026) [480p] [UND]
 https://archive.org/download/plim-plim_202612/Unix/001.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg" group-title="Animación",Batman Knightfall Part 2 Knightquest (2026) [480p] [UND]
+https://archive.org/download/plim-plim_202612/Unix/005.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/tT7wk65X4czBIxDjoPRMNw5JhKD.jpg" group-title="Animación",Blue Lock: Episodio Nagi (2024) [1080p] [DUAL]
 https://archive.org/download/05_20260621/servers/05.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gOuw9cnXTiK3XrI0oNwqUEYRKg4.jpg" group-title="Animación",Guardianes Del Museo 2 Los Tesoros De Egipto (2026) [720p] [DUAL]
@@ -2545,6 +2541,10 @@ https://dl.dropbox.com/s/jfmtmjozfz0uq2z/cr3pu5cul05.avi
 https://dl.dropbox.com/s/irfxi4idpcr69wm/cr3pu5cul02.avi
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1YjDHBC4v2O7IQDKYAiM8fOxzf3.jpg" group-title="Fantasía",Donnie Darko (2001) [480p] [DUAL]
 https://archive.org/download/02_20260425_20260425_1709/Latex/12.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ekfB30eDEJAHHEW7yI4gLcq0k3A.jpg" group-title="Fantasía",Ebenezer Los fantasmas de Navidad (2026) [720p] [UND]
+https://archive.org/download/plim-plim_202612/Unix/006.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ekfB30eDEJAHHEW7yI4gLcq0k3A.jpg" group-title="Fantasía",Ebenezer Los fantasmas de Navidad (2026) [SUBBED]
+https://archive.org/download/plim-plim_202612/Unix/004.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uLn4xdrPNKVjMYhKaBIktmYDwbk.jpg" group-title="Fantasía",El Joven Manos de Tijera (1990) [480p] [DUAL]
 https://archive.org/download/10_20260430_20260430_1725/unix/06.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/qx0ROTFkMSbnR6g0zGDRE4cGuWY.jpg" group-title="Fantasía",El Laberinto del Fauno (2006) [336p] [UND]
@@ -2562,9 +2562,9 @@ https://dl.dropbox.com/s/x2rnvflu7x8smnr/fullmetal%20alchemist%20pel%c3%adcula.m
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5b1y7Bbr8BxSK5luKMyiqIgdkNh.jpg" group-title="Fantasía",Furia de Titanes 2 (2012) [360p] [UND]
 https://dl.dropbox.com/s/m9aqf4x4bjqjaju/fdt.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gR8np00iNFdMOsoCDTlcUjkGcCC.jpg" group-title="Fantasía",Ghost: la Sombra del Amor (1990) [720p] [DUAL]
-https://archive.org/download/05_20251029/MANJARO/08.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gR8np00iNFdMOsoCDTlcUjkGcCC.jpg" group-title="Fantasía",Ghost: la Sombra del Amor (1990) [720p] [DUAL]
 https://archive.org/download/07_20260430_20260430_2109/editores/02.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gR8np00iNFdMOsoCDTlcUjkGcCC.jpg" group-title="Fantasía",Ghost: la Sombra del Amor (1990) [720p] [DUAL]
+https://archive.org/download/05_20251029/MANJARO/08.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/e1IpWvTNFCBuHKLXnDv3oQJuUAl.jpg" group-title="Fantasía",Ghostbusters Apocalipsis fantasma (2024) [720p] [DUAL]
 https://archive.org/download/002_20260804/Linux/002.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/aVhgRBLFarEik6vlMumQ0so3Skf.jpg" group-title="Fantasía",Ghosts The Possession of Button House (2026) [480p] [UND]
@@ -2598,17 +2598,17 @@ https://archive.org/download/05_20251202_202512/Linux/04.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/orrhp2IGI46lXuHK7NuKoNtXdfs.jpg" group-title="Fantasía",Inframundo: La Evolución (2006) [480p] [DUAL]
 https://archive.org/download/05_20251202_202512/Linux/01.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3L1iVZBtzFUavfVG9LGfFjfsYvC.jpg" group-title="Fantasía",Inmortales (2011) [1080p] [DUAL]
-https://archive.org/download/003_20260730_20260730_1919/Unix/004.mkv
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3L1iVZBtzFUavfVG9LGfFjfsYvC.jpg" group-title="Fantasía",Inmortales (2011) [1080p] [DUAL]
 https://archive.org/download/001_20261013/Unix/006.mkv
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3L1iVZBtzFUavfVG9LGfFjfsYvC.jpg" group-title="Fantasía",Inmortales (2011) [1080p] [DUAL]
+https://archive.org/download/003_20260730_20260730_1919/Unix/004.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/7DgCv4sOScbIo99VPcTXk7C4UQD.jpg" group-title="Fantasía",La Leyenda del Jinete Sin Cabeza (1999) [720p] [DUAL]
 https://archive.org/download/9_20250723_20250723/linux/08.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5XzpIKstLGoudINPCWvylnujxjS.jpg" group-title="Fantasía",La reina de los condenados (2002) [480p] [DUAL]
 https://archive.org/download/asterix_202506/pbx/03.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/eVTlk5O6simP30vTd3sA1BNQZgV.jpg" group-title="Fantasía",La Torre Oscura (2017) [720p] [DUAL]
-https://archive.org/download/07_20260501/upload/11.mp4
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/eVTlk5O6simP30vTd3sA1BNQZgV.jpg" group-title="Fantasía",La Torre Oscura (2017) [720p] [DUAL]
 https://archive.org/download/11_20251104/Gedit/11.mp4
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/eVTlk5O6simP30vTd3sA1BNQZgV.jpg" group-title="Fantasía",La Torre Oscura (2017) [720p] [DUAL]
+https://archive.org/download/07_20260501/upload/11.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/i8qn2A0Qfjj45EXlZVt92WnX7iH.jpg" group-title="Fantasía",Maléfica (2014) [720p] [DUAL]
 https://archive.org/download/04_20260404/up/05.mp4
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/eZOkXqHXWCKytd78TggAtJ0M3gU.jpg" group-title="Fantasía",Maléfica 2: la Dueña del Mal (2019) [720p] [DUAL]
